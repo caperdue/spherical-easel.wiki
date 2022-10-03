@@ -30,7 +30,7 @@ Alek originally was going to work on the drag and drop feature, but after talkin
 Gabe managed to balance time with the project well, but he thinks that he will need to put more time in during the upcoming sprints to make a more meaningful impact on the project. Now that he is more familiar with the expectations for the zig zag feature, he should be able to implement it during the next sprint in a reasonable time. Overall, he thinks the upcoming sprints will be successful and the project should come together nicely.
 
 ## Update of Burndown Chart
-![Burndown Chart](https://ibb.co/KLn5cP1)
+![Burndown Chart](https://cdn.discordapp.com/attachments/1026552958562865262/1026553011213971586/1111111212.png)
 
 ## Teamwork Reflections
 Between Gabe, Alek, and Carly, the work effort has been positive and believe we all hold crucial roles that help contribute to the goals of the team. There has been a lot of research completed in this sprint, so a lot of the sprint was spent assisting and ensuring we have enough groundwork completed in order to continue. General communication is going well as the team communicates through Discord primarily as well as in person before sponsor meetings. 
