@@ -32,6 +32,8 @@ Gabe managed to balance time with the project well, but he thinks that he will n
 ## Update of Burndown Chart
 ![Burndown Chart](https://cdn.discordapp.com/attachments/1026552958562865262/1026553011213971586/1111111212.png)
 
+Based on the first sprint, given that a lot of it was spent on additional research, we predict that future sprints will be more development-driven with around a similar number of points. We predict there will be quicker updates on issues throughout our sprints with shifting towards finishing up work on the shortcuts feature and transitioning into working on the notifications feature in the project.
+
 ## Teamwork Reflections
 Between Gabe, Alek, and Carly, the work effort has been positive and believe we all hold crucial roles that help contribute to the goals of the team. There has been a lot of research completed in this sprint, so a lot of the sprint was spent assisting and ensuring we have enough groundwork completed in order to continue. General communication is going well as the team communicates through Discord primarily as well as in person before sponsor meetings. 
 
