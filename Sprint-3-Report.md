@@ -1,6 +1,6 @@
 ## Intended Progress
 
-Spherical Easel's first sprint started off mainly for code research and preparing the necessary work in order to make changes on the front end in regards to notifications and shortcut changes.
+Spherical Easel's third sprint mostly focused on reworking the notifications system, changing the way the current tool is displayed, and creating a new tab for displaying constructions
 
 For Carly, the goal of this sprint was to finalize the work in the notifications feature which took up the whole sprint. This included the UI changes as well as additional back end work to rework individual components of the messaging system, including a component named MessageBox that is responsible for handling Spherical Easel's messaging logic.
 
