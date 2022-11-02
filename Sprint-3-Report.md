@@ -30,8 +30,8 @@ Alek believes that the project is going well so far, but he thinks that he will 
 Gabe believes that the project has mostly been going well, but that he needs to start working on his tasks earlier to budget time for any issues that come up in the process. The next sprint will mostly be spent finishing and polishing the new constructions tab which needs work done in Firebase to get the full functionality that the sponsors desire. He expects that he should be able to complete his expected tasks for the next sprint.
 
 ## Update of Burndown Chart
+<img width="972" alt="Screen Shot 2022-11-02 at 6 20 14 PM" src="https://user-images.githubusercontent.com/72278437/199613563-c8f25b42-afad-4e11-9333-49e6b9f8480a.png">
 
-[![image.png](https://i.postimg.cc/3wLxyBSK/image.png)](https://postimg.cc/947hKGHS)
 
 The burndown chart for this sprint showed steady progression, but left a bit to be desired at the end. One issue that was intended for this sprint was not completed until the day after the sprint ended. The goal for next sprint will be to continue with the steady progression that we saw this sprint, but to complete more issues instead of pushing them back to the next sprint.
 
