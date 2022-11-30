@@ -6,28 +6,28 @@ For Carly, the goal of this sprint was to assist in reworking the backend for th
 
 For Alek, the goal of this sprint was to 
 
-For Gabe, the goal of this sprint was to 
+For Gabe, the goal of this sprint was to work on the frontend of the constructions rework and finish the final poster. He also planned on checking over previously implemented features to ensure they were prepared for the final pull request. This sprint was mostly focused on polishing code and writing documentation rather than development.
 
 ## Progress Reflection
 Carly believes that the work that has been completed so far has been manageable and created a great learning experience. Although the team did not fully complete the constructions feature due to a bigger increase in scope, she believes this sprint was spent productively polishing things up. She has been happy with working with the sponsors and the team and believes decent work has been accomplished over the project. She believes the project has given her more experience practicing project management skills. Working on Spherical Easel has also taught her how to adhere to good development practices. 
 
 Alek believes that 
 
-Gabe believes that
+Gabe believes that throughout the semester the project has gone well and a good amount of work was contributed to the final product. The team was able to improve their ability to work in a team and effectively communicate what work needed to be done and any problems they encountered. He was hoping to make more progress with the constructions rework but the expected work was more than anticipated for the sprint. Working as a team and with the sponsors went well, and he was able to gain experience working on a large scale project.
 
 ## Problems Encountered
 For Carly, there were some issues in expectations of the constructions feature. She had expected to complete more over the sprint, but due to increases to scope and lack of time, she could not fully finish along with the team the remaining portions of the constructions feature. However, on a positive note, a lot of the groundwork is laid out for the sponsors to continue their future work and the code is reflected on a separate branch from the final project branch. Ideally, she wishes that she and the team had more time to fully finalize the remaining feature. She understands that project development time is limited to a semester. Nonetheless, she believes she has accomplished a lot of work over the course of the project despite not fully completing the last planned epic.
 
 For Alek,
 
-For Gabe, 
+For Gabe, there were issues completing the constructions rework due to a misjudgment in the scope of the feature and the amount of time left for development in the sprint. Although a good baseline for the new feature was established, this sprint was mostly focused on polishing and documentation so there was not enough time to finish the feature. He wishes that he would have been able to contribute more to this last feature, but with the final sprint coming to an end he was still satisfied with the work that had been accomplished.
 
 ## Projected Progress & Future Work
 Carly believes that the overall planned progress of the team's work and the actual work is pretty close. She believes that there should be no more development worked will be planned for the rest of the semester but her time will be dedicated towards finishing the class's final deliverables. If there was more time to work on Spherical Easel, she would dedicate her time with the team to finish the construction feature and finalize the backend. 
 
 Alek believes that 
 
-Gabe believes that 
+Gabe believes that the actual progress nearly met the expectations of the projected progress. The team was able to develop most of the features that were planned for the semester. With this sprint coming to a close, there will be no more time dedicated to development. The rest of the semester will be used to finish the final deliverables. If there was more time dedicated to development, he would push to finish the constructions rework by completing the frontend.
 
 ## Update of Burndown Chart
 
@@ -40,5 +40,5 @@ Between Gabe, Alek, and Carly, the team contributed well to meet the planned dev
 
 
 ## Conclusion
-
+Overall, the team dedicated this sprint mostly to polishing code and creating the final poster, with little development work done. A good baseline for the constructions rework was developed on the frontend and the backend, but would need finalizing by the work of a future team. After this sprint, there will be no more development work done due to the team focusing on the final deliverables.
 
