@@ -31,9 +31,9 @@ Gabe believes that the actual progress nearly met the expectations of the projec
 
 ## Update of Burndown Chart
 
+![burndown](https://user-images.githubusercontent.com/95245148/204914380-5b511318-2e7d-4cc9-bdcb-f484a55bc420.PNG)
 
-
-The burndown chart for this sprint 
+The burndown chart for this sprint did not show much progression. While a lot was one on it, the team was not able to get one of the big issues which was the construction rework done. The rest of the sprint was spent on the poster which was not finished until the last day and was not updated to closed. The goal for the next sprint will be to work on the final deliverables for the class.
 
 ## Teamwork Reflections
 Between Gabe, Alek, and Carly, the team contributed well to meet the planned development features. Over the course of the semester, the team has actively collaborated in weekly meetings with each other and their sponsors. It seems that the team's overall workflow has greatly contributed to the success of the team. The team has also noticed a general increase in ZenHub efforts and better time management efforts over the course of the semester as well. The Spherical Easel project has been a great learning experience for everyone. 
