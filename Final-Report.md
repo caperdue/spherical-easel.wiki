@@ -67,7 +67,9 @@ _Figure 0: Example of component structure_
 The team also routinely used ZenHub to track feature progress and what was going to be completed each sprint. The team found this effective and helped to ensure that features were getting completed given the timeline of the semester.
 
 ### Areas of Technical Growth
+
 **Carly**
+
 I felt like I learned a lot throughout the course of the semester contributing to Spherical Easel. The project has given me a better exposure to front end development. More specifically, I believe this project has taught me more advanced concepts of Vue and Vuetify that I had not previously been exposed to before. For example, I learned more about emitting components up the component tree in Vue. This was something I was familiar with and heard of prior but had not actually had the chance to implement it. In addition, I also learned a lot more about project management and how to work collaboratively in teams. ZenHub was a great introduction to trying to incorporate concepts of Agile. 
 
 Another aspect I saw technical growth in was more about Vuetify. In the project, I saw advanced usages of the Vuetify instance. Through this project, I learned how to mutate the object in order to add new icons that are currently in the application with my changes. For example, the bell icon for the notification panel is generated through mutating the global Vuetify instance and adding additional icons to the page. I got a better chance to incorporate better testing practices as well.
