@@ -24,8 +24,6 @@ _Figure 0: Notifications panel_
 
 _Figure 0: Notifications panel with filter_
 
-
-
 ### Shortcut Component
 
 ### Current Tool Component
@@ -39,7 +37,6 @@ _Figure 0: Current Tool with toolbox maximized_
 
 _Figure 0: Current Tool with toolbox minimized_
 
-
 ### Tools and Libraries
 **Vue.js**
 The team used Vue.js as our front end to help build components for the web user interface for Spherical Easel. Vue.js is a library built off of HTML, CSS, and JavaScript that helped the team build web components for the user to see.
@@ -50,7 +47,6 @@ On top of Vue.js, the team utilized the Vuetify framework to help build our user
 <img width="500" alt="Screenshot 2022-12-15 at 10 41 09 AM" src="https://user-images.githubusercontent.com/72278437/207903747-9c69d1c6-51d7-45b9-9892-a7224fb5edc2.png">
 
 _Figure 0: Code sample of a Vuetify component_
-
 
 **Firebase**
 The team used Firebase which is responsible for holding constructions (work that the user has created) as well as user information. We utilized the existing database in Firebase to make backend changes for constructions for imported geometrical drawings within the Spherical Easel application. Firebase was be used as a tool for reference and testing as well as supporting importing construction drawings within the application.
@@ -70,9 +66,15 @@ _Figure 0: Example of component structure_
 
 The team also routinely used ZenHub to track feature progress and what was going to be completed each sprint. The team found this effective and helped to ensure that features were getting completed given the timeline of the semester.
 
-
 ### Areas of Technical Growth
+**Carly**
+I felt like I learned a lot throughout the course of the semester contributing to Spherical Easel. The project has given me a better exposure to front end development. More specifically, I believe this project has taught me more advanced concepts of Vue and Vuetify that I had not previously been exposed to before. For example, I learned more about emitting components up the component tree in Vue. This was something I was familiar with and heard of prior but had not actually had the chance to implement it. In addition, I also learned a lot more about project management and how to work collaboratively in teams. ZenHub was a great introduction to trying to incorporate concepts of Agile. 
 
+Another aspect I saw technical growth in was more about Vuetify. In the project, I saw advanced usages of the Vuetify instance. Through this project, I learned how to mutate the object in order to add new icons that are currently in the application with my changes. For example, the bell icon for the notification panel is generated through mutating the global Vuetify instance and adding additional icons to the page. I got a better chance to incorporate better testing practices as well.
+
+**Gabe**
+
+**Alek**
 
 ## Software Engineering Code of Ethics and Professional Practice
 
