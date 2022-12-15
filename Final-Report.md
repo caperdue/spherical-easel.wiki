@@ -18,33 +18,33 @@ The notification system added a new directive message type for messages that are
 
 <img width="800" alt="Screenshot 2022-12-15 at 11 23 55 AM" src="https://user-images.githubusercontent.com/72278437/207915290-e4cddde3-1e9a-4c9f-b3f2-4d32dfefe6fd.png">
 
-_Figure 0: Notifications panel_
+_Figure 1: Notifications panel_
 
 <img width="800" alt="Screenshot 2022-12-15 at 11 24 35 AM" src="https://user-images.githubusercontent.com/72278437/207915519-849f25f1-a3d5-45b4-8a3d-8293ec78d04d.png">
 
-_Figure 0: Notifications panel with filter_
+_Figure 2: Notifications panel with filter_
 
 ### Shortcut Component
 The shortcut component was added in order to improve the user experience and allow tool selection to be more accessible. This feature was implemented by using some of the existing logic found on the other shortcuts such as the zoom tool and the undo/redo shortcuts. This functionality was then made into its own component called `ShortCutIcon` where a tool could be easily made into its own shortcut in the corners of the easel. A styling function was then made called `listItemStyle` that would position the shortcut icons in a triangular/zig-zag pattern to optimize the amount of space that the icons take up in each corner. This also improves the organization of the shortcut icons and allows for more icons to be added easily in the future.
 
 ![easel-old](https://user-images.githubusercontent.com/59736412/207939146-c4b8b302-b0d8-4656-a46a-806aaaa6a794.png)
 
-_Figure 0: Easel without new shortcut icons_
+_Figure 3: Easel without new shortcut icons_
 
 ![easel-new](https://user-images.githubusercontent.com/59736412/207939313-251d0c34-2a66-44dd-b18e-5a6df9f59d25.png)
 
-_Figure 0: Easel with new shortcut icons_
+_Figure 4: Easel with new shortcut icons_
 
 ### Current Tool Component
 The Current Tool display was reworked in a couple of ways. Before it used to be in the App.vue file placed in a footer at the bottom of the application. The display got changed from that to its own component called ‘CurrentToolSelection’. The format of the display also got reworked. Before the display would be formatted as Current Tool: followed by the tool name. In the reworked version it just says the current name. We also added the icon of the tool selected to be displayed just before the message. This new component is placed inside the left pane just above the toolbox and as a result of that we formatted the component so that when the pane is minimized only the icon of the tool will be displayed. When a user clicks on a new tool, the tool display message and icon will change to the corresponding tool that was selected. 
 
 ![Report 1](https://user-images.githubusercontent.com/95245148/207926949-c562258d-a4b7-44f5-b38b-f274e36da7d5.PNG)
 
-_Figure 0: Current Tool with toolbox maximized_
+_Figure 5: Current Tool with toolbox maximized_
 
 ![Report 2](https://user-images.githubusercontent.com/95245148/207927027-0f95d020-1170-40d1-8e1f-205d3231a56d.PNG)
 
-_Figure 0: Current Tool with toolbox minimized_
+_Figure 6: Current Tool with toolbox minimized_
 
 ### Tools and Libraries
 **Vue.js**
@@ -55,14 +55,14 @@ On top of Vue.js, the team utilized the Vuetify framework to help build our user
 
 <img width="500" alt="Screenshot 2022-12-15 at 10 41 09 AM" src="https://user-images.githubusercontent.com/72278437/207903747-9c69d1c6-51d7-45b9-9892-a7224fb5edc2.png">
 
-_Figure 0: Code sample of a Vuetify component_
+_Figure 7: Code sample of a Vuetify component_
 
 **Firebase**
 The team used Firebase which is responsible for holding constructions (work that the user has created) as well as user information. We utilized the existing database in Firebase to make backend changes for constructions for imported geometrical drawings within the Spherical Easel application. Firebase was be used as a tool for reference and testing as well as supporting importing construction drawings within the application.
 
 <img width="800" alt="Screenshot 2022-12-15 at 10 42 10 AM" src="https://user-images.githubusercontent.com/72278437/207903983-e809af3e-33fd-47e3-85e6-0fd8f3d3aefa.png">
 
-_Figure 0: Firebase console of Spherical Easel_
+_Figure 8: Firebase console of Spherical Easel_
 
 ### Repository Organization and Management
 The repository held for development is stored in a forked repository of the original Spherical Easel project. In there, the team kept a `main` branch to keep the code that reflects production. From the beginning of the semester, the team and sponsors agreed upon keeping a working project branch that holds the most stable version of features added by the team. This branch is called `capstone-fall-2022`. Any time a member of the team contributed to a feature, they would create a branch with a naming convention to detail the purpose of the development work. 
@@ -71,7 +71,7 @@ For added features that required new components, we added new files for each com
 
 <img width="480" alt="Screenshot 2022-12-15 at 10 52 55 AM" src="https://user-images.githubusercontent.com/72278437/207907429-5b1a721a-c6d5-4cc9-867a-2e93c0592570.png">
 
-_Figure 0: Example of component structure_
+_Figure 9: Example of component structure_
 
 The team also routinely used ZenHub to track feature progress and what was going to be completed each sprint. The team found this effective and helped to ensure that features were getting completed given the timeline of the semester.
 
