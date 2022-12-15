@@ -76,7 +76,10 @@ Another aspect I saw technical growth in was more about Vuetify. In the project,
 
 **Gabe**
 
-**Alek**
+Over the semester, I felt like I was able to learn a lot through working on Spherical Easel. I was familiar with using Vue before, but I was able to see many more advanced features that deepened my understanding of Vue. I was also not familiar with using TypeScript with Vue before and it opened up a new approach that I could take in the future. Dynamic styling was something that I hadn’t used very often in the past as well and I was able to gain some experience using that.
+
+Another field that I felt I had technical growth was interacting with Firebase on the frontend. I had never used or interacted with Firebase before and now I feel I would be more comfortable working with it in the future. Although my usage of Firebase was for a short period of time, I now have a better idea of what to expect with it and its common use cases.
+
 
 **Alek**
 
@@ -86,7 +89,48 @@ SCRUM is another aspect of this project that I had very little experience in tha
 
 ## Software Engineering Code of Ethics and Professional Practice
 
+**Principle 2: CLIENT AND EMPLOYER**
+
+2.01. Provide service in their areas of competence, being honest and forthright about any limitations of their experience and education.
+
+When deciding who was going to work on certain features, we would discuss who was capable and what difficulties we might encounter. This principle was mainly present during sprint planning meetings.
+
+**Principle 3: PRODUCT**
+
+3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.
+
+While working with our sponsors to decide what features to prioritize, scope was always a major focus for our group. There were many potential features that we decided to omit because they would not be achievable within the given time frame.
+
+3.07. Strive to fully understand the specifications for software on which they work.
+	Before working on implementing new features, doing a reasonable amount of research within the codebase was common. We would not start developing until we had a strong understanding of the code that we would be working on.
+
+3.10. Ensure adequate testing, debugging, and review of software and related documents on which they work.
+
+After implementing a feature, we would test it to ensure that it had the correct functionality. Alongside that, we would have a code review among the team and later with the sponsors for potential improvements or changes.
+
+**Principle 7: COLLEAGUES**
+
+7.02. Assist colleagues in professional development.
+
+We would assist each other in any situation where someone needed help. Whether it was documentation, writing code, or solving other technical issues, we would always help to further each other's professional development.
+
+7.08. In situations outside of their own areas of competence, call upon the opinions of other professionals who have competence in that area.
+
+In times when we were struggling on how to start implementing a feature, we would look to our sponsors because of their familiarity with the project and codebase. They would supply us with a wealth of valuable information that could help us in continuing our development.
+
+**Principle 8: SELF**
+
+8.03. Improve their ability to produce accurate, informative, and well-written documentation.
+
+As the semester progressed, our ability to write effective documentation improved. We learned from every sprint report to improve our future documentation. Our ability to estimate time requirements for features also improved, leading to better burndown charts.
+
+8.04. Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.
+
+With each feature that was implemented, our understanding of the codebase and our ability to write effective code increased. Understanding the code was a major priority for us because it would be difficult to effectively develop without it.
+
 ## Teamwork Reflection
+
+We had weekly meetings with our team and with our sponsors that allowed us to always be on the same page and know what we needed to accomplish. Communication was very effective amongst the team, whether it be discussing details about features, asking for help or suggestions, or communicating deadlines, we were always consistent. When it came to assigning tasks to complete for a sprint, we effectively divided the work to team members who fit the skill set and were able to complete the work in a timely manner. Alongside development, non-technical work like reports and presentations were divided evenly amongst the group members. In the end, we all made good contributions to the project through effective planning and time management. Each team member knew what they needed to do thanks to our emphasis on planning effective sprints. We were also able to collaborate well with the sponsors due to meeting before our sponsor meetings to set expectations and fuel discussions. This allowed for our sponsor meetings to run smoothly and provide us with valuable feedback.
 
 ## Conclusion
 
