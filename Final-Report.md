@@ -78,6 +78,12 @@ Another aspect I saw technical growth in was more about Vuetify. In the project,
 
 **Alek**
 
+**Alek**
+
+Coming into this project I had very little experience with GitHub and Git. This project has helped me learn and get more comfortable about many aspects of Git and GitHub. I used Git and GitHub only a couple of times in the past so getting more practice with both was very helpful. The largest area in this that I learned was about branching which I never had previously done before. I only have web development experience through the Web App development class at GVSU so this project has helped me understand that process more as well as all of the frameworks, languages, and the Firebase database that we used to develop this progress. In particular this project helped me understand how to make and use Vue.js components better than I previously did. 
+
+SCRUM is another aspect of this project that I had very little experience in that this project helped me learn and be more comfortable with. Due to those sprints, sprint reports, and presentations my writing skill has also improved.
+
 ## Software Engineering Code of Ethics and Professional Practice
 
 ## Teamwork Reflection
