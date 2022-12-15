@@ -33,6 +33,18 @@ The team used Firebase which is responsible for holding constructions (work that
 
 _Figure 0: Firebase console of Spherical Easel_
 
+### Repository Organization and Management
+The repository held for development is stored in a forked repository of the original Spherical Easel project. In there, the team kept a `main` branch to keep the code that reflects production. From the beginning of the semester, the team and sponsors agreed upon keeping a working project branch that holds the most stable version of features added by the team. This branch is called `capstone-fall-2022`. Any time a member of the team contributed to a feature, they would create a branch with a naming convention to detail the purpose of the development work. 
+
+For added features that required new components, we added new files for each component to provide abstraction. For example, with the new Current Tool and Shortcut feature, the team organized these components into new files under `src/components`. This provided better organization throughout the development process and thus kept structure consistent with the current application's structure.
+
+<img width="486" alt="Screenshot 2022-12-15 at 10 52 55 AM" src="https://user-images.githubusercontent.com/72278437/207907017-4d3e6ef1-aa57-47d0-bfcf-b77c575a0e3b.png"> 
+
+_Figure 0: Example of added component to the Spherical Easel application _
+
+
+### Areas of Technical Growth
+
 
 ## Software Engineering Code of Ethics and Professional Practice
 
