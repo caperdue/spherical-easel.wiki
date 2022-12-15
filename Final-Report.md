@@ -72,7 +72,7 @@ The team also routinely used ZenHub to track feature progress and what was going
 
 Throughout this semester our team was able to rework several of the features of the Spherical Easel app and to add some new functionality to it as well. We were able to rework the current messaging system to allow for a history of messages and the filtering of those messages. We also reworked the display of the current tool to display in a new location that is easier for the user to see. The display rework also included adding the tool icon next to the displayed name. Lastly, we were able to add new shortcuts to the easel that are hardcoded to the four basic tools of creating circles, lines, line segments, and points. 
 
-**Major Challenges**
+**Major Challenges Encountered**
 
 Our team faced a couple of major challenges when working through this project. One was that because this project involved using an already existing and large codebase it took some time to be able to navigate it fully. This resulted in a lot of time just researching the codebase and its different components until we were able to get a grasp on what everything did.
 
