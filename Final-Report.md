@@ -27,7 +27,13 @@ _Figure 0: Notifications panel with filter_
 ### Shortcut Component
 The shortcut component was added in order to improve the user experience and allow tool selection to be more accessible. This feature was implemented by using some of the existing logic found on the other shortcuts such as the zoom tool and the undo/redo shortcuts. This functionality was then made into its own component called `ShortCutIcon` where a tool could be easily made into its own shortcut in the corners of the easel. A styling function was then made called `listItemStyle` that would position the shortcut icons in a triangular/zig-zag pattern to optimize the amount of space that the icons take up in each corner. This also improves the organization of the shortcut icons and allows for more icons to be added easily in the future.
 
+![easel-old](https://user-images.githubusercontent.com/59736412/207939146-c4b8b302-b0d8-4656-a46a-806aaaa6a794.png)
 
+_Figure 0: Easel without new shortcut icons_
+
+![easel-new](https://user-images.githubusercontent.com/59736412/207939313-251d0c34-2a66-44dd-b18e-5a6df9f59d25.png)
+
+_Figure 0: Easel with new shortcut icons_
 
 ### Current Tool Component
 The Current Tool display was reworked in a couple of ways. Before it used to be in the App.vue file placed in a footer at the bottom of the application. The display got changed from that to its own component called ‘CurrentToolSelection’. The format of the display also got reworked. Before the display would be formatted as Current Tool: followed by the tool name. In the reworked version it just says the current name. We also added the icon of the tool selected to be displayed just before the message. This new component is placed inside the left pane just above the toolbox and as a result of that we formatted the component so that when the pane is minimized only the icon of the tool will be displayed. When a user clicks on a new tool, the tool display message and icon will change to the corresponding tool that was selected. 
