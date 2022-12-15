@@ -29,6 +29,16 @@ _Figure 0: Notifications panel with filter_
 ### Shortcut Component
 
 ### Current Tool Component
+The Current Tool display was reworked in a couple of ways. Before it used to be in the App.vue file placed in a footer at the bottom of the application. The display got changed from that to its own component called ‘CurrentToolSelection’. The format of the display also got reworked. Before the display would be formatted as Current Tool: followed by the tool name. In the reworked version it just says the current name. We also added the icon of the tool selected to be displayed just before the message. This new component is placed inside the left pane just above the toolbox and as a result of that we formatted the component so that when the pane is minimized only the icon of the tool will be displayed. When a user clicks on a new tool, the tool display message and icon will change to the corresponding tool that was selected. 
+
+![Report 1](https://user-images.githubusercontent.com/95245148/207926949-c562258d-a4b7-44f5-b38b-f274e36da7d5.PNG)
+
+_Figure 0: Current Tool with toolbox maximized_
+
+![Report 2](https://user-images.githubusercontent.com/95245148/207927027-0f95d020-1170-40d1-8e1f-205d3231a56d.PNG)
+
+_Figure 0: Current Tool with toolbox minimized_
+
 
 ### Tools and Libraries
 **Vue.js**
