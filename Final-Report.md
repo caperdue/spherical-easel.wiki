@@ -8,6 +8,12 @@ At the start of the semester, Spherical Easel was approximately about 50% comple
 
 ## Spherical Easel
 
+### Notification System
+
+### Shortcut Component
+
+### Current Tool Component
+
 ## Software Engineering Code of Ethics and Professional Practice
 
 ## Teamwork Reflection
