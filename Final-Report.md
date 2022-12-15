@@ -20,6 +20,10 @@ The notification system added a new directive message type for messages that are
 
 _Figure 0: Notifications panel_
 
+<img width="1000" alt="Screenshot 2022-12-15 at 11 24 35 AM" src="https://user-images.githubusercontent.com/72278437/207915519-849f25f1-a3d5-45b4-8a3d-8293ec78d04d.png">
+
+_Figure 0: Notifications panel with filter_
+
 
 
 ### Shortcut Component
