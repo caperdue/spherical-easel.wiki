@@ -91,40 +91,41 @@ SCRUM is another aspect of this project that I had very little experience in tha
 
 **Principle 2: CLIENT AND EMPLOYER**
 
-2.01. Provide service in their areas of competence, being honest and forthright about any limitations of their experience and education.
+_2.01. Provide service in their areas of competence, being honest and forthright about any limitations of their experience and education._
 
 When deciding who was going to work on certain features, we would discuss who was capable and what difficulties we might encounter. This principle was mainly present during sprint planning meetings.
 
 **Principle 3: PRODUCT**
 
-3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.
+_3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose._
 
 While working with our sponsors to decide what features to prioritize, scope was always a major focus for our group. There were many potential features that we decided to omit because they would not be achievable within the given time frame.
 
-3.07. Strive to fully understand the specifications for software on which they work.
-	Before working on implementing new features, doing a reasonable amount of research within the codebase was common. We would not start developing until we had a strong understanding of the code that we would be working on.
+_3.07. Strive to fully understand the specifications for software on which they work._
 
-3.10. Ensure adequate testing, debugging, and review of software and related documents on which they work.
+Before working on implementing new features, doing a reasonable amount of research within the codebase was common. We would not start developing until we had a strong understanding of the code that we would be working on.
+
+_3.10. Ensure adequate testing, debugging, and review of software and related documents on which they work._
 
 After implementing a feature, we would test it to ensure that it had the correct functionality. Alongside that, we would have a code review among the team and later with the sponsors for potential improvements or changes.
 
 **Principle 7: COLLEAGUES**
 
-7.02. Assist colleagues in professional development.
+_7.02. Assist colleagues in professional development._
 
 We would assist each other in any situation where someone needed help. Whether it was documentation, writing code, or solving other technical issues, we would always help to further each other's professional development.
 
-7.08. In situations outside of their own areas of competence, call upon the opinions of other professionals who have competence in that area.
+_7.08. In situations outside of their own areas of competence, call upon the opinions of other professionals who have competence in that area._
 
 In times when we were struggling on how to start implementing a feature, we would look to our sponsors because of their familiarity with the project and codebase. They would supply us with a wealth of valuable information that could help us in continuing our development.
 
 **Principle 8: SELF**
 
-8.03. Improve their ability to produce accurate, informative, and well-written documentation.
+_8.03. Improve their ability to produce accurate, informative, and well-written documentation._
 
 As the semester progressed, our ability to write effective documentation improved. We learned from every sprint report to improve our future documentation. Our ability to estimate time requirements for features also improved, leading to better burndown charts.
 
-8.04. Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.
+_8.04. Improve their understanding of the software and related documents on which they work and of the environment in which they will be used._
 
 With each feature that was implemented, our understanding of the codebase and our ability to write effective code increased. Understanding the code was a major priority for us because it would be difficult to effectively develop without it.
 
