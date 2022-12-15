@@ -14,6 +14,19 @@ At the start of the semester, Spherical Easel was approximately about 50% comple
 
 ### Current Tool Component
 
+**Tools and Libraries**
+Vue.js
+The team used Vue.js as our front end to help build components for the web user interface for Spherical Easel. Vue.js is a library built off of HTML, CSS, and JavaScript that helped the team build web components for the user to see.
+
+Vuetify
+On top of Vue.js, the team utilized the Vuetify framework to help build our user interfaces using Material Design. Vuetify can be considered an extension of Vue.js in that it is a component framework built off of Vue.js. Throughout the majority of the team's development, Vuetify was used to construct individual elements of the project and was utilized to create custom components throughout the application, such as the new `ShortcutIcon` component as well as the `CurrentToolSelection` component.
+
+Firebase
+The team used Firebase which is responsible for holding constructions (work that the user has created) as well as user information. We utilized the existing database in Firebase to make backend changes for constructions for imported geometrical drawings within the Spherical Easel application. Firebase was be used as a tool for reference and testing as well as supporting importing construction drawings within the application.
+
+
+
+
 ## Software Engineering Code of Ethics and Professional Practice
 
 ## Teamwork Reflection
