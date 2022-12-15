@@ -22,6 +22,7 @@ The team used Vue.js as our front end to help build components for the web user 
 On top of Vue.js, the team utilized the Vuetify framework to help build our user interfaces using Material Design. Vuetify can be considered an extension of Vue.js in that it is a component framework built off of Vue.js. Throughout the majority of the team's development, Vuetify was used to construct individual elements of the project and was utilized to create custom components throughout the application, such as the new `ShortcutIcon` component as well as the `CurrentToolSelection` component.
 
 <img width="500" alt="Screenshot 2022-12-15 at 10 41 09 AM" src="https://user-images.githubusercontent.com/72278437/207903747-9c69d1c6-51d7-45b9-9892-a7224fb5edc2.png">
+
 _Figure 0: Code sample of a Vuetify component_
 
 
@@ -29,6 +30,7 @@ _Figure 0: Code sample of a Vuetify component_
 The team used Firebase which is responsible for holding constructions (work that the user has created) as well as user information. We utilized the existing database in Firebase to make backend changes for constructions for imported geometrical drawings within the Spherical Easel application. Firebase was be used as a tool for reference and testing as well as supporting importing construction drawings within the application.
 
 <img width="800" alt="Screenshot 2022-12-15 at 10 42 10 AM" src="https://user-images.githubusercontent.com/72278437/207903983-e809af3e-33fd-47e3-85e6-0fd8f3d3aefa.png">
+
 _Figure 0: Firebase console of Spherical Easel_
 
 
