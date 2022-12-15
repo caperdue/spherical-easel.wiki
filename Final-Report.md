@@ -69,3 +69,24 @@ The team also routinely used ZenHub to track feature progress and what was going
 ## Teamwork Reflection
 
 ## Conclusion
+
+Throughout this semester our team was able to rework several of the features of the Spherical Easel app and to add some new functionality to it as well. We were able to rework the current messaging system to allow for a history of messages and the filtering of those messages. We also reworked the display of the current tool to display in a new location that is easier for the user to see. The display rework also included adding the tool icon next to the displayed name. Lastly, we were able to add new shortcuts to the easel that are hardcoded to the four basic tools of creating circles, lines, line segments, and points. 
+
+**Major Challenges**
+
+Our team faced a couple of major challenges when working through this project. One was that because this project involved using an already existing and large codebase it took some time to be able to navigate it fully. This resulted in a lot of time just researching the codebase and its different components until we were able to get a grasp on what everything did.
+
+A second issue we encountered was with the current tool display. When changing from tool to tool, there was an issue where the icon for the current tool would not update properly even though the variable it was using was. This caused a small setback in the development of the current tool display. Eventually we were able to work it out by binding that variable to a key which would allow it to render properly.
+Our estimations for the different issues for the sprints were fairly accurate, but there were some issues that required more time than we anticipated. Due to this some of our development had to get pushed back as we would have to finish those issues from previous sprints. 
+
+**Future Work**
+
+One of the epics that we were working on for the last couple sprints was a rework of the construction feature. This involved a new front end display of the page for loading the constructions allowing for a search bar and filtering. On the back end there was also a rework on how the constructions were stored in Firebase. This was a much larger feature than we initially thought so it was not completed and is still open for finishing in the future. 
+
+A Second feature that was planned but we were not able to do was the ability to customize the tool shortcuts per user. This would allow through both a menu and through drag and drop functionality the users to choose what couple of tools they would want at the corners of the easel for a shortcut. 
+
+Another enhancement that could be made is with the messaging system. One of the possible plans was to allow for the users to select what types of messages would be displayed. For example, if they were an advanced user with experience with the application they could choose to not have directive messages show up when a tool is selected. 
+
+**Key to success**
+
+Our team feels that the Web Application Development class at GVSU did a great job in preparing us for this project. Most of us were at least familiar with each of the languages, Firebase, and frameworks that were used for this project. We also feel that our weekly meetings both as a group and with our sponsors allowed us to collaborate more effectively on this project and to be successful with our goals for the project. 
