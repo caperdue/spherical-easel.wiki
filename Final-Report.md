@@ -38,9 +38,11 @@ The repository held for development is stored in a forked repository of the orig
 
 For added features that required new components, we added new files for each component to provide abstraction. For example, with the new Current Tool and Shortcut feature, the team organized these components into new files under `src/components`. This provided better organization throughout the development process and thus kept structure consistent with the current application's structure.
 
-<img width="486" alt="Screenshot 2022-12-15 at 10 52 55 AM" src="https://user-images.githubusercontent.com/72278437/207907017-4d3e6ef1-aa57-47d0-bfcf-b77c575a0e3b.png"> 
+<img width="480" alt="Screenshot 2022-12-15 at 10 52 55 AM" src="https://user-images.githubusercontent.com/72278437/207907429-5b1a721a-c6d5-4cc9-867a-2e93c0592570.png">
 
-_Figure 0: Example of added component to the Spherical Easel application _
+_Figure 0: Example of component structure_
+
+The team also routinely used ZenHub to track feature progress and what was going to be completed each sprint. The team found this effective and helped to ensure that features were getting completed given the timeline of the semester.
 
 
 ### Areas of Technical Growth
